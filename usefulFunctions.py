@@ -6,6 +6,15 @@ from tqdm import tqdm
 def fermatTesting(n):
     return powersOverModulus(2, n-1, n) == 1
 
+def fibonacci_generator():
+    a = 0
+    b = 1
+    while True:
+        temp_b = a + b
+        a = b
+        b = temp_b
+        yield b
+
 def countFactors(num, primes):
     answer = 1
     i = 0
