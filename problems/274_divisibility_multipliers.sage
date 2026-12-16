@@ -1,6 +1,8 @@
 from usefulFunctions import sieveOfEratosthenes
 from tqdm import tqdm
 
+# ANSWER = 1601912348822
+
 # def p_iterator():
 #     p_bases = [3,7,9,11]
 #     addend = 0
